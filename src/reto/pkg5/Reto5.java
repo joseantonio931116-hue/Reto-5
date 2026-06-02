@@ -15,6 +15,8 @@ public class Reto5 {
     /**
      * @param args the command line arguments
      */
+    
+    //Este programa es para calcula el área de un triángulo
     public static void main(String[] args) {
         
         Scanner sc = new Scanner(System.in);
